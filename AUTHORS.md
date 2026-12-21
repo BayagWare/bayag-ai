@@ -1,7 +1,7 @@
 # Authors
 
 This project is developed and maintained as part of the
-Renzy Infrastructure Suite.
+BayagWare.
 
 ## Core Authors & Maintainers
 
